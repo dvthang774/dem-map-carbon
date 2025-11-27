@@ -1,0 +1,38 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Wetland A"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              107.58,
+              16.45
+            ],
+            [
+              107.59,
+              16.45
+            ],
+            [
+              107.59,
+              16.46
+            ],
+            [
+              107.58,
+              16.46
+            ],
+            [
+              107.58,
+              16.45
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

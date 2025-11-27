@@ -1,0 +1,33 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "SS001",
+        "soil_type": "Clay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.583,
+          16.468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sample_id": "SS002",
+        "soil_type": "Silt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.59,
+          16.46
+        ]
+      }
+    }
+  ]
+}

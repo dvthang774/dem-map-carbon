@@ -1,0 +1,8 @@
+
+dash
+plotly
+geopandas
+rasterio
+matplotlib
+numpy
+shapely

@@ -1,0 +1,33 @@
+{
+  "type": "Feature",
+  "properties": {
+    "name": "Th\u1eeba Thi\u00ean Hu\u1ebf"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          107.2,
+          16.0
+        ],
+        [
+          107.9,
+          16.0
+        ],
+        [
+          107.9,
+          16.8
+        ],
+        [
+          107.2,
+          16.8
+        ],
+        [
+          107.2,
+          16.0
+        ]
+      ]
+    ]
+  }
+}
